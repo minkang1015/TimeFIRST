@@ -1,0 +1,2 @@
+792f4982c9c82c1944dee7099e9fe5dc6eda1094
+PATCH: src/reldiff/data/dataset.py one-line .float() cast on the order tensor (torch 2.9 dtype strictness, semantics unchanged, verifiable via git diff)

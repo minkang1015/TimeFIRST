@@ -1,0 +1,9 @@
+model,arm,ts,cs,sd,lg
+tabularargn,base,0.727,0.800,0.915,0.824
+tabularargn,sweep-lgcp,0.956,0.821,0.927,0.847
+tabularargn,sweep-ipp,0.901,0.831,0.934,0.847
+tabularargn,sweep-poisson,0.883,0.833,0.934,0.845
+clavaddpm,base,0.696,0.844,0.961,0.816
+clavaddpm,sweep-lgcp,0.956,0.818,0.953,0.806
+clavaddpm,sweep-ipp,0.901,0.819,0.953,0.806
+clavaddpm,sweep-poisson,0.883,0.822,0.953,0.810

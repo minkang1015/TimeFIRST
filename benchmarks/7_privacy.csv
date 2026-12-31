@@ -1,0 +1,17 @@
+dataset,model,arm,mean,std
+berka_mia,tabularargn,base,0.498,0.002
+berka_mia,tabularargn,timefirst,0.503,0.002
+berka_mia,clavaddpm,base,0.501,0.011
+berka_mia,clavaddpm,timefirst,0.500,0.007
+coupon_mia,tabularargn,base,0.505,0.002
+coupon_mia,tabularargn,timefirst,0.497,0.004
+coupon_mia,clavaddpm,base,0.500,0.003
+coupon_mia,clavaddpm,timefirst,0.495,0.004
+online_retail_mia,tabularargn,base,0.543,0.005
+online_retail_mia,tabularargn,timefirst,0.539,0.010
+online_retail_mia,clavaddpm,base,0.552,0.018
+online_retail_mia,clavaddpm,timefirst,0.556,0.020
+sparkov_mia,tabularargn,base,0.506,0.002
+sparkov_mia,tabularargn,timefirst,0.506,0.009
+sparkov_mia,clavaddpm,base,0.506,0.004
+sparkov_mia,clavaddpm,timefirst,0.501,0.004

@@ -1,0 +1,17 @@
+{
+  "poc/data/berka/full/account.asc": "58d7f50abd72e9b1a5568346f74bb54cd71224ee1db9f09a27d7cac563f38cc6",
+  "poc/data/berka/full/trans.asc": "75ab2f39df9d79d79c5c900de90ddd28248b689f214598ac9fa2ff0f574a70d2",
+  "data/berka/raw/account.csv": "d166823d78902271be7cd9b039ee78d496dcfe597ac1f54c14c4c37bd34edb01",
+  "data/berka/raw/trans.csv": "a0e9cd523be82043e35687f9fc8c0045250909108834dfa28805b35512d34e06",
+  "poc/data/coupon/full/user_list.csv": "8f6428cab33d61611f717ef19b2d24c18ab6108fe5257355946bebf4fff0c8de",
+  "poc/data/coupon/full/coupon_visit_train.csv": "d422dd855c5cfb8133abdca2e95fe666ab1848db51f83bced4c2671587ade098",
+  "data/coupon/raw/account.csv": "1952bd9990cf462f26abcc8dcfe9532f8097729a80daf25912329d1ecf7142d0",
+  "data/coupon/raw/trans.csv": "14e7cbb768bb6f2f9c975f96213365cdf263ac5d6baa0241781242d9e6210fd0",
+  "poc/data/online_retail/full/online_retail_II.xlsx": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+  "data/online_retail/raw/account.csv": "54c04bff79b39a2828176284eabd2c06c7fb41550575d2a4be32d148e7e522d6",
+  "data/online_retail/raw/trans.csv": "b90760b3bb503ce07a71876a169fd26af5fac84e07f5309b22f9cc3186c36fd6",
+  "poc/data/sparkov/full/fraudTrain.csv": "fd7139200dbfcbed0b6742bbe05a4f1abce532c4fef20918228a651647a3e75d",
+  "poc/data/sparkov/full/fraudTest.csv": "12d553ab19440c752d2531ee1af44bb64f12cc3d3839f1649f19e81c230545f0",
+  "data/sparkov/raw/account.csv": "a885d99847e1b7394f11a0f9b57580a3a90f500626f22c005087334ee336766a",
+  "data/sparkov/raw/trans.csv": "7baade3efc74abff406026cf9fbc7129ec00d68e1e7a1bc3276faeec139c3041"
+}

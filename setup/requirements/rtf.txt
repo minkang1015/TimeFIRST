@@ -1,0 +1,7 @@
+-r shared-cu128.txt
+numpy==2.2.6
+pandas==2.3.3
+pyarrow==26.0.1
+python-dateutil==4.0.0
+scikit-learn==1.9.1
+scipy==1.18.1

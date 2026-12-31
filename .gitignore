@@ -1,0 +1,90 @@
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.omx/
+runs/
+*.egg-info/
+dist/
+build/
+*.pt
+*.pth
+*.ckpt
+*.pid
+
+# large data & external artifacts (kept on disk, NOT tracked in git)
+# data/ holds all datasets (one folder per dataset); only its README is tracked.
+data/*
+!data/README.md
+seq2synth/
+catboost_info/
+.omc/
+*.pdf
+*.parquet
+*.asc
+*.xlsx
+*.zip
+.git.bak/
+archive/
+/external/
+kaggle.json
+/kaggle.json
+/*.jpg
+/*.png
+
+# --- project artifacts (kept on disk, not tracked) ---
+paper/
+models/
+logs/
+logs_*.log
+baselines/*/work/
+
+# --- scratch, backups, archived scripts (kept on disk, not tracked) ---
+_regen_backup/
+_fix_backup/
+figures/archive/
+*.bak
+*.bak7
+*.bak_pre_*
+*.orig
+*.ntbak
+*.scbak
+*.t4bak
+
+# --- keep the paper's figure snapshots for viewing on GitHub ---
+!figures/fig_intro.pdf
+!figures/fig_main.pdf
+baselines/*/repo
+baselines/*/venv
+
+# poc/: raw-data input directory for build_contract.py, never tracked
+poc/
+
+# --- repository cleanup ---
+baselines/Seq2Synth/
+# work-queue scratch (run_queue.sh inputs and locks)
+baselines/*/jobs_*.txt
+baselines/*/jobs_*.txt.lock
+baselines/*/jobs_*.txt.taken
+# scattered logs not named logs_*
+baselines/filler.log
+baselines/sched.log
+eval/*_gpu*.log
+# git worktree (commits live on a separate branch; do not delete)
+.claude/worktrees/
+# local tool settings; not part of the project
+.claude/settings.local.json
+# manuscript (LaTeX sources and compiled figures) is kept out of the code repo
+paper_draft/
+
+# DECISIONS.md: internal design/decision notes; the content goes into the paper appendix, not the repo.
+DECISIONS.md
+
+# all run logs consolidated under logs/; the logs_*.log pattern is kept so dormant scripts writing
+# to old locations stay out of git.
+logs/
+
+# Generated evaluation outputs and adapter scratch files
+/results/
+*.temp
